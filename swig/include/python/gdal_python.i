@@ -3407,8 +3407,11 @@ def _WarnIfUserHasNotSpecifiedIfUsingOgrExceptions():
     _WarnIfUserHasNotSpecifiedIfUsingExceptions()
 
     if len(args) >= 2 and isinstance(args[1], Band):
-        ds = args[1].GetDataset()
+        band = args[1]
+        ds = band.GetDataset()
         if ds:
+            if ds.RasterCount > 1 and band.GetBand() >= 1:
+                ds = Translate("", ds, format="VRT", bandList=[band.GetBand()])
             args = [arg for arg in args]
             args[1] = ds
             args = tuple(args)
