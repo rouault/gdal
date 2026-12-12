@@ -11087,9 +11087,30 @@ static CPLErr NCDFGet1DVar(int nCdfId, int nVarId, char **pszValue)
     switch (nVarType)
     {
         case NC_CHAR:
-            nc_get_vara_text(nCdfId, nVarId, start, count, pszVarValue);
+        {
+            if (nVarLen >= nVarValueSize)
+            {
+                nVarValueSize = nVarLen + 1;
+                char *pszVarValueNew = static_cast<char *>(
+                    VSI_REALLOC_VERBOSE(pszVarValue, nVarValueSize));
+                if (!pszVarValueNew)
+                {
+                    CPLFree(pszVarValue);
+                    return CE_Failure;
+                }
+                pszVarValue = pszVarValueNew;
+            }
+            status =
+                nc_get_vara_text(nCdfId, nVarId, start, count, pszVarValue);
+            if (status != NC_NOERR)
+            {
+                CPLFree(pszVarValue);
+                return CE_Failure;
+            }
             pszVarValue[nVarLen] = '\0';
             break;
+        }
+
         case NC_BYTE:
         {
             signed char *pscTemp = static_cast<signed char *>(
