@@ -1217,6 +1217,17 @@ def test_basic_test_create_copy_band():
     assert out_ds.GetRasterBand(1).Checksum() == 1
 
 
+def test_basic_test_create_copy_band_of_multiband_dataset():
+    mem_driver = gdal.GetDriverByName("MEM")
+    src_ds = mem_driver.Create("", 1, 1, 3)
+    for i in range(3):
+        src_ds.GetRasterBand(i + 1).Fill(i + 1)
+
+    out_ds = mem_driver.CreateCopy("", src_ds.GetRasterBand(2))
+    assert out_ds.RasterCount == 1
+    assert out_ds.GetRasterBand(1).Checksum() == 2
+
+
 def test_basic_window_type():
 
     pytest.importorskip("numpy")
