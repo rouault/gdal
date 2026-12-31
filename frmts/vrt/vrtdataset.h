@@ -854,6 +854,7 @@ class CPL_DLL VRTRasterBand CPL_NON_FINAL : public GDALRasterBand
                                        bool &bHasWarnedAboutRAMUsage,
                                        size_t &nAccRAMUsage);
 
+    using GDALRasterBand::SetNoDataValue;
     CPLErr SetNoDataValue(double) override;
     CPLErr SetNoDataValueAsInt64(int64_t nNoData) override;
     CPLErr SetNoDataValueAsUInt64(uint64_t nNoData) override;
