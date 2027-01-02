@@ -13,6 +13,7 @@
  * SPDX-License-Identifier: MIT
  ****************************************************************************/
 #include <algorithm>
+#include <cmath>
 #include <limits>
 
 #include "cpl_string.h"
@@ -1858,7 +1859,8 @@ RMFDataset *RMFDataset::Open(GDALOpenInfo *poOpenInfo, RMFDataset *poParentDS,
                 double centerXCoord =
                     poDS->sHeader.dfLLX +
                     (poDS->nRasterXSize * poDS->sHeader.dfPixelSize / 2.0);
-                padfPrjParams[7] = floor((centerXCoord - 500000.0) / 1000000.0);
+                padfPrjParams[7] =
+                    std::floor((centerXCoord - 500000.0) / 1000000.0);
             }
             else
             {
