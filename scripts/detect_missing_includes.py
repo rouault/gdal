@@ -60,6 +60,7 @@ symbols = {
     "std::isfinite": "cmath",
     "std::log": "cmath",
     "std::log10": "cmath",
+    "std::pow": "cmath",
     "std::rint": "cmath",
     "std::round": "cmath",
     "std::sin": "cmath",
