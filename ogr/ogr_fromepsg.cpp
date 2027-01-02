@@ -24,7 +24,6 @@
 #include <memory>
 #include <string>
 #include <vector>
-#include <limits>
 
 #include "cpl_conv.h"
 #include "cpl_csv.h"

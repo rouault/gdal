@@ -16,7 +16,6 @@
 #include "ogr_api.h"
 #include "ogrsf_frmts.h"
 
-#include <algorithm>
 #include <iterator>
 #include <string>
 #include <vector>

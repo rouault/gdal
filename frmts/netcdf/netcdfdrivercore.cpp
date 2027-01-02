@@ -19,7 +19,6 @@
 
 #include "netcdfdrivercore.h"
 
-#include <algorithm>
 #include <cctype>
 #include <string_view>
 

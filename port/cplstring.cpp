@@ -14,7 +14,6 @@
 #include "cpl_port.h"
 #include "cpl_string.h"
 
-#include <cctype>
 #include <cstdarg>
 #include <cstddef>
 #include <cstring>

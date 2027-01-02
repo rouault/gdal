@@ -19,12 +19,9 @@
 #include "rawdataset.h"
 
 #include <climits>
-#include <cmath>
 #include <cstdlib>
 #include <cstring>
 
-#include <algorithm>
-#include <limits>
 #include <string>
 
 #include "cpl_conv.h"

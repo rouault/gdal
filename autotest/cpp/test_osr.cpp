@@ -16,8 +16,6 @@
 #include "ogr_srs_api.h"
 #include "ogr_spatialref.h"
 
-#include <algorithm>
-#include <cmath>
 #include <string>
 
 #include "gtest_include.h"

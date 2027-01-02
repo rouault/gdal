@@ -25,7 +25,6 @@
 #include <limits>
 #include <map>
 #include <set>
-#include <utility>
 
 #include "ogr_parquet.h"
 

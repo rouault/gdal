@@ -21,7 +21,6 @@
 #include <cstdlib>
 #include <cstring>
 #include <cwchar>
-#include <algorithm>
 #include <limits>
 #include <string>
 

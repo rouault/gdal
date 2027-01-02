@@ -14,7 +14,6 @@
 #define MARCHING_SQUARES_CONTOUR_GENERATOR_H
 
 #include <vector>
-#include <algorithm>
 
 #include "gdal.h"
 

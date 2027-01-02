@@ -11,7 +11,6 @@
  ****************************************************************************/
 
 #include <array>
-#include <cmath>
 #include <iterator>
 #include <limits>
 #include <string>

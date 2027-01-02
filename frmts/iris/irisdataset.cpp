@@ -22,7 +22,6 @@
 #include "gdal_cpp_functions.h"
 #include "ogr_spatialref.h"
 
-#include <algorithm>
 #include <cassert>
 #include <cmath>
 #include <sstream>

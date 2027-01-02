@@ -24,7 +24,6 @@
 
 #include <cmath>
 #include <cstring>
-#include <algorithm>
 
 #include "cpl_error.h"
 #include "cpl_string.h"

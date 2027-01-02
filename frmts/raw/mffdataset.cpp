@@ -20,7 +20,6 @@
 
 #include <cctype>
 #include <cmath>
-#include <algorithm>
 
 enum
 {

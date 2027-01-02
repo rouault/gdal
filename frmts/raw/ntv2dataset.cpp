@@ -22,7 +22,6 @@
 #include "ogr_srs_api.h"
 #include "rawdataset.h"
 
-#include <algorithm>
 #include <cmath>
 
 // Format documentation: https://github.com/Esri/ntv2-file-routines

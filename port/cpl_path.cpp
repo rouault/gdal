@@ -24,7 +24,6 @@
 #include <unistd.h>
 #endif
 
-#include <algorithm>
 #include <string>
 #include <string_view>
 

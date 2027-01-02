@@ -11,7 +11,6 @@
  ****************************************************************************/
 #pragma once
 
-#include <limits>
 #include <algorithm>
 
 /* This file is to be used with openjpeg 2.1 or later */
