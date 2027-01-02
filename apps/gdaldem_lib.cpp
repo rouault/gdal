@@ -378,7 +378,7 @@ static CPLErr GDALGeneric3x3Processing(
                                 : (eSrcDT == GDT_UInt16) ? 65535
                                                          : 32767;
 
-            if (fabs(dfNoDataValue - floor(dfNoDataValue + 0.5)) < 1e-2 &&
+            if (std::fabs(dfNoDataValue - floor(dfNoDataValue + 0.5)) < 1e-2 &&
                 dfNoDataValue >= nMinVal && dfNoDataValue <= nMaxVal)
             {
                 fSrcNoDataValue = static_cast<T>(floor(dfNoDataValue + 0.5));
@@ -2600,7 +2600,7 @@ GDALGeneric3x3RasterBand<T>::GDALGeneric3x3RasterBand(
                                 : (eSrcDT == GDT_UInt16) ? 65535
                                                          : 32767;
 
-            if (fabs(dfNoDataValue - floor(dfNoDataValue + 0.5)) < 1e-2 &&
+            if (std::fabs(dfNoDataValue - floor(dfNoDataValue + 0.5)) < 1e-2 &&
                 dfNoDataValue >= nMinVal && dfNoDataValue <= nMaxVal)
             {
                 fSrcNoDataValue = static_cast<T>(floor(dfNoDataValue + 0.5));
