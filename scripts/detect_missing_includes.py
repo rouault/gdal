@@ -57,6 +57,7 @@ symbols = {
     "std::isinf": "cmath",
     "std::isfinite": "cmath",
     "std::log": "cmath",
+    "std::log10": "cmath",
     "std::rint": "cmath",
     "std::round": "cmath",
     "std::sin": "cmath",
