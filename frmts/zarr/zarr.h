@@ -19,8 +19,8 @@
 #include "gdal_pam_multidim.h"
 #include "memmultidim.h"
 
-#include <array>
 #include <iterator>
+#include <functional>
 #include <map>
 #include <memory>
 #include <mutex>

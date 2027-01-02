@@ -23,9 +23,11 @@
 #include <cstring>
 
 #include <algorithm>
+#include <iterator>
 #include <limits>
 #include <mutex>
 #include <new>
+#include <type_traits>
 #include <utility>
 #include <vector>
 

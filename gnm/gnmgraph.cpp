@@ -33,6 +33,7 @@
 #include <algorithm>
 #include <limits>
 #include <set>
+#include <utility>
 
 //! @cond Doxygen_Suppress
 GNMGraph::GNMGraph()

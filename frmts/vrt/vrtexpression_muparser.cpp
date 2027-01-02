@@ -14,9 +14,12 @@
 #include "cpl_string.h"
 
 #include <cmath>
+#include <cctype>
 #include <limits>
 #include <map>
 #include <optional>
+#include <utility>
+
 #include "muparser_header.h"
 
 namespace gdal
