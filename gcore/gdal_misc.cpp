@@ -1695,7 +1695,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
     }
 
     int nSampleRate = static_cast<int>(
-        std::max(1.0, sqrt(static_cast<double>(nBlockCount)) - 2.0));
+        std::max(1.0, std::sqrt(static_cast<double>(nBlockCount)) - 2.0));
 
     if (nSampleRate == nBlocksPerRow && nSampleRate > 1)
         nSampleRate--;
@@ -1799,7 +1799,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
                             pDataRef)[iOffset * 2];
                         const double dfImag = reinterpret_cast<const GInt16 *>(
                             pDataRef)[iOffset * 2 + 1];
-                        dfValue = sqrt(dfReal * dfReal + dfImag * dfImag);
+                        dfValue = std::sqrt(dfReal * dfReal + dfImag * dfImag);
                         break;
                     }
                     case GDT_CInt32:
@@ -1808,7 +1808,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
                             pDataRef)[iOffset * 2];
                         const double dfImag = reinterpret_cast<const GInt32 *>(
                             pDataRef)[iOffset * 2 + 1];
-                        dfValue = sqrt(dfReal * dfReal + dfImag * dfImag);
+                        dfValue = std::sqrt(dfReal * dfReal + dfImag * dfImag);
                         break;
                     }
                     case GDT_CFloat16:
@@ -1819,7 +1819,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
                         const double dfImag =
                             reinterpret_cast<const GFloat16 *>(
                                 pDataRef)[iOffset * 2 + 1];
-                        dfValue = sqrt(dfReal * dfReal + dfImag * dfImag);
+                        dfValue = std::sqrt(dfReal * dfReal + dfImag * dfImag);
                         break;
                     }
                     case GDT_CFloat32:
@@ -1828,7 +1828,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
                             pDataRef)[iOffset * 2];
                         const double dfImag = reinterpret_cast<const float *>(
                             pDataRef)[iOffset * 2 + 1];
-                        dfValue = sqrt(dfReal * dfReal + dfImag * dfImag);
+                        dfValue = std::sqrt(dfReal * dfReal + dfImag * dfImag);
                         break;
                     }
                     case GDT_CFloat64:
@@ -1837,7 +1837,7 @@ int CPL_STDCALL GDALGetRandomRasterSample(GDALRasterBandH hBand, int nSamples,
                             pDataRef)[iOffset * 2];
                         const double dfImag = reinterpret_cast<const double *>(
                             pDataRef)[iOffset * 2 + 1];
-                        dfValue = sqrt(dfReal * dfReal + dfImag * dfImag);
+                        dfValue = std::sqrt(dfReal * dfReal + dfImag * dfImag);
                         break;
                     }
                     case GDT_Unknown:
