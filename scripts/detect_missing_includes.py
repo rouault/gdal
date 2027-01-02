@@ -46,6 +46,7 @@ symbols = {
     "std::tolower": "cctype",
     "std::toupper": "cctype",
     "std::abs": "cmath",
+    "std::atan": "cmath",
     "std::ceil": "cmath",
     "std::exp": "cmath",
     "std::fabs": "cmath",
