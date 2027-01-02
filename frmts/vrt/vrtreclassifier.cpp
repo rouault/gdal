@@ -14,6 +14,7 @@
 #include "vrtreclassifier.h"
 
 #include <algorithm>
+#include <cctype>
 #include <cmath>
 #include <iterator>
 #include <limits>
@@ -39,7 +40,7 @@ CPLErr Reclassifier::Interval::Parse(const char *s, char **rest)
     bool bMinIncluded;
     bool bMaxIncluded;
 
-    while (isspace(*start))
+    while (std::isspace(*start))
     {
         start++;
     }
@@ -76,7 +77,7 @@ CPLErr Reclassifier::Interval::Parse(const char *s, char **rest)
     }
     start++;
 
-    while (isspace(*start))
+    while (std::isspace(*start))
     {
         start++;
     }
@@ -98,7 +99,7 @@ CPLErr Reclassifier::Interval::Parse(const char *s, char **rest)
     }
     start = end + 1;
 
-    while (isspace(*start))
+    while (std::isspace(*start))
     {
         start++;
     }
@@ -211,7 +212,7 @@ CPLErr Reclassifier::Init(const char *pszText,
 
     while (*end != '\0')
     {
-        while (isspace(*start))
+        while (std::isspace(*start))
         {
             start++;
         }
@@ -255,7 +256,7 @@ CPLErr Reclassifier::Init(const char *pszText,
             }
         }
 
-        while (isspace(*end))
+        while (std::isspace(*end))
         {
             end++;
         }
@@ -270,7 +271,7 @@ CPLErr Reclassifier::Init(const char *pszText,
 
         start = end + 1;
 
-        while (isspace(*start))
+        while (std::isspace(*start))
         {
             start++;
         }
@@ -305,7 +306,7 @@ CPLErr Reclassifier::Init(const char *pszText,
             }
         }
 
-        while (isspace(*end))
+        while (std::isspace(*end))
         {
             end++;
         }
