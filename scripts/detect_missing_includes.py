@@ -49,6 +49,7 @@ symbols = {
     "std::atan": "cmath",
     "std::atan2": "cmath",
     "std::ceil": "cmath",
+    "std::cos": "cmath",
     "std::exp": "cmath",
     "std::fabs": "cmath",
     "std::floor": "cmath",
